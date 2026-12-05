@@ -28,6 +28,13 @@ double divide(double a, double b)
 
 int main()
 {
+    cout << "Name: Sara Said" << endl;
+cout << "Registration Number: 16301" << endl;
+cout << "Project Name: Simple Calculator" << endl;
+
+cout << "\n============================\n" << endl;
+
+
     double num1, num2;
     int choice;
 
@@ -72,6 +79,6 @@ int main()
         default:
             cout << "Invalid choice!";
     }
-
+  
     return 0;
 }
